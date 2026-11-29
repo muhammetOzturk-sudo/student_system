@@ -1,0 +1,14 @@
+# Derlenmiş nesne dosyaları
+*.o
+*.out
+*.a
+*.so
+
+# Çalıştırılabilir dosyalar
+student_system
+main
+
+# Editör dosyaları
+.vscode/
+.idea/
+*.swp
