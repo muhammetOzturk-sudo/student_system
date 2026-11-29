@@ -1,0 +1,11 @@
+CS3005_DB_V1
+SETTINGS|30
+[STUDENTS]
+00101|Ali Veli|Computer Engineering|3|ali.veli@example.edu|1
+00102|Ayse Yilmaz|Software Engineering|2|ayse.yilmaz@example.edu|1
+[COURSES]
+CS3005|System Programming|5|60|20.0|30.0|50.0
+MATH1004|Linear Algebra|4|50|10.0|40.0|50.0
+[ENROLLMENTS]
+00101|CS3005|2026-Fall|2|85.0|70.0|90.0
+00102|MATH1004|2026-Fall|0|80.0|-1.0|-1.0
